@@ -1,0 +1,11 @@
+Date,Product,Category,Quantity,Unit_Price,Total_Sales,Cost_Price,Total_Cost,Profit,Month
+05/01/2026,Laptop,Electronics,2,150000,300000,112500,225000,75000,January
+10/01/2026,Mouse,Accessories,10,2500,25000,1875,18750,6250,January
+03/02/2026,Keyboard,Accessories,5,5000,25000,3750,18750,6250,February
+15/02/2026,Laptop,Electronics,1,150000,150000,112500,112500,37500,February
+08/03/2026,Monitor,Electronics,3,45000,135000,33750,101250,33750,March
+20/03/2026,Mouse,Accessories,8,2500,20000,1875,15000,5000,March
+05/04/2026,Keyboard,Accessories,6,5000,30000,3750,22500,7500,April
+18/04/2026,Laptop,Electronics,2,150000,300000,112500,225000,75000,April
+10/05/2026,Monitor,Electronics,4,45000,180000,33750,135000,45000,May
+22/05/2026,Mouse,Accessories,12,2500,30000,1875,22500,7500,May

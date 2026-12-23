@@ -1,0 +1,56 @@
+SALES DATA ANALYSIS PROJECT
+========================================
+
+PROJECT TITLE
+Sales Data Analysis & Visualization Using Python
+
+PROJECT OVERVIEW
+This beginner-level project analyzes a sample retail sales dataset
+using Python in Google Colab.
+
+TOOLS AND LIBRARIES
+- Google Colab
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+
+DATASET
+- Number of sales records: 10
+- Products: Laptop, Mouse, Keyboard, Monitor
+- Categories: Electronics, Accessories
+- Period: January to May 2026
+
+KEY RESULTS
+- Total Revenue: LKR 1,195,000.00
+- Estimated Total Profit: LKR 298,750.00
+- Total Quantity Sold: 53
+- Best-selling Product by Revenue: Laptop
+- Highest Estimated Profit Product: Laptop
+- Top Sales Category: Electronics
+- Highest Sales Month: April
+
+ANALYSIS TASKS
+1. Created a sample sales dataset.
+2. Calculated total sales for each record.
+3. Summarized total revenue and quantity sold.
+4. Analyzed sales by product.
+5. Visualized product sales with a bar chart.
+6. Analyzed monthly sales and created a line chart.
+7. Analyzed sales by category and created a pie chart.
+8. Estimated product profit and visualized profit by product.
+9. Exported the data and analysis to CSV and Excel.
+10. Prepared a final PDF report.
+
+IMPORTANT ASSUMPTION
+Cost price is estimated as 75% of the unit selling price.
+Therefore, estimated gross profit is 25% of sales revenue.
+This is only a learning-project assumption and should be replaced
+with actual cost data for real business analysis.
+
+CONCLUSION
+The project demonstrates how Python data-analysis libraries can
+be used to summarize, analyze and visualize sales performance.
+
+========================================

@@ -21,6 +21,7 @@ This project focuses on analyzing sales data using Python and various data analy
 - Seaborn
 
 ## 📂 Project Files
+
 | File | Description |
 |---|---|
 | Sales_Data_Analysis_Project.ipynb | Python Notebook |
@@ -28,8 +29,22 @@ This project focuses on analyzing sales data using Python and various data analy
 | Sales_Analysis_Report.csv | Sales Dataset |
 | Sales_Analysis_Final_Report.pdf | Final PDF Report |
 | Sales_Project_Documentation.txt | Project Documentation |
+| requirements.txt | Python Dependencies |
+| SALES_DASHBOARD.png | Professional Sales Dashboard |
+| Sales_Data_Analysis_Presentation.pptx | Project PowerPoint Presentation |
 
 ## 📈 Key Results
+
+- **Total Revenue:** LKR 1,195,000
+- **Estimated Total Profit:** LKR 298,750
+- **Total Quantity Sold:** 53
+- **Best Selling Product:** Laptop
+- **Highest Sales Month:** April
+- **Top Sales Category:** Electronics
+
+## 📊 Project Dashboard
+
+![Sales Dashboard](SALES_DASHBOARD.png)
 
 - **Total Revenue:** LKR 1,195,000
 - **Estimated Total Profit:** LKR 298,750
